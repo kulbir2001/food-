@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+#carousel{
+    max-height: 500px;
+}
+#navbar {
+    /* background-color:burlywood;  */
+    font-style: italic;
+ /* padding-left: 50px; */
+    font-size: xx-large;
+    font-weight: 900;
+    color:aliceblue;
+    font-family: Comic Sans MS, cursive;
+    margin-bottom: 10px;
+    padding: 10px;
+  
+    
+    
+  }
+  #navv{
+    background-color:rosybrown;
+    /* height: 60px; */
+    /* width:'100%'; */
+    /* border-radius: 30px; */
+  }
+  #card{
+    border-radius: 30px;
+    background-color:darkgray ;
+    /* padding: 5px; */
+  }
+  #card-image{
+    border-top-right-radius:30px;
+    border-top-left-radius:30px;
+  }
+  #search{
+    border-radius: 30px;
+    border-color: red;
+    background-color:azure;
+
+  }
+  #option{
+    border-radius: 10px;
+    background-color:azure;
+  }
+  #login{
+     background-color:bisque;
+     margin-top: 30px;
+     border-radius: 20px;
+     padding-top: 10px;
+     padding-right: 20px;
+     padding-left: 20px;
+     width: 700px;
+     height: 330px;
+     
+     /* background-image: "myproj/Images/pic1.jpg"; */
+     
+  }
+  #login1{
+    border-radius: 10px;
+  }
+  #signup{
+    background-color:bisque;
+    margin-top: 30px;
+    border-radius: 20px;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-left: 20px;
+    width: 700px;
+  /* color:black; */
+
+  }
+  #signup1{
+    border-radius: 10px;
+  }
+  #sign{
+    text-align: center;
+    margin-top: 5px;
+    font-size: xx-large;
+    font-style: italic;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 600;
+  }
+  #log{
+    text-align: center;
+    margin-top: 5px;
+    font-size: xx-large;
+    font-style: italic;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 600;
+  }
+  #carousel{
+    margin-bottom: 20px;
+  }
+  #loggin{
+    background-image: "";
+  }
+ 
